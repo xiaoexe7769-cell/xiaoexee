@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>XIAO EXE - Premium Panels</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:rgb(6, 3, 31);
+color:rgb(231, 231, 231);
+overflow-x:hidden;
+}
+
+/* PARTICLES */
+
+#particles-js{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:70px 20px;
+}
+
+header h1{
+font-size:50px;
+letter-spacing:3px;
+}
+
+/* PANELS */
+
+.panel-container{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+padding:40px;
+}
+
+/* CARD */
+
+.card{
+
+width:320px;
+padding:30px;
+
+border-radius:20px;
+
+background:rgba(238, 230, 255, 0.05);
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,0.1);
+
+transition:.4s;
+
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00f7ff;
+}
+
+.price{
+margin:20px 0;
+font-size:20px;
+color:#00f7ff;
+}
+
+/* LIST */
+
+ul{
+list-style:none;
+margin-bottom:20px;
+}
+
+ul li{
+margin:8px 0;
+}
+
+/* MAIN BUTTON */
+
+.main-btn{
+
+padding:12px 25px;
+
+border:none;
+
+border-radius:30px;
+
+cursor:pointer;
+
+color:white;
+
+background:linear-gradient(45deg,#ff00ff,#00f7ff);
+
+font-weight:600;
+
+}
+
+/* SOCIAL BUTTONS */
+
+.social{
+
+display:none;
+
+margin-top:15px;
+
+}
+
+.social a{
+
+display:block;
+
+margin:8px 0;
+
+padding:10px;
+
+border-radius:25px;
+
+text-decoration:none;
+
+color:white;
+
+text-align:center;
+
+font-weight:600;
+
+}
+
+.whatsapp{
+
+background:#25D366;
+
+}
+
+.discord{
+
+background:#5865F2;
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<header>
+
+<h1>⚡ XIAO EXE ⚡</h1>
+<p>All Are 101% Main Id Safe . Only For PC</p>
+
+</header>
+
+
+<section class="panel-container">
+
+
+<!-- CARD 1 -->
+
+<div class="card">
+
+<h2>Aimbot Location</h2>
+
+<h6>Only Aimbot Location</h6>
+
+<div class="price">1 Month $3 / 300TK</div>
+<div class="price">1 ob Update $6 / 600TK</div>
+
+
+<ul>
+<li>✔ 85%-90% Head Rate</li>
+<li>✔ Hedshot</li
+<li>✔ Enemy Location</li>
+<li>✔ Key Bind System</li>
+</ul>
+
+<button class="main-btn" onclick="toggle(1)">Choose Plan</button>
+
+<div class="social" id="social1">
+
+<a href="https://wa.me/message/L46PEA25DRDKE1" class="whatsapp">WhatsApp</a>
+
+
+<a href="https://discord.gg/PAsBCMH3vt
+" class="discord">Discord</a>
+
+</div>
+
+</div>
+
+
+<!-- CARD 2 -->
+
+<div class="card">
+
+<h2>Premium Panel</h2>
+
+<div class="price"> 1 Month $5 / 500TK</div>
+<div class="price"> 1 ob Update $10 / 1000TK</div>
+
+<ul>
+<li>85%-90% Head Rate</li>
+<li>✔ Sniper Scope</li>
+<li>✔  Sniper Switch</li>
+<li>✔  LocationMenu</li>
+<li>✔ Key Bind System</li
+</ul>
+
+
+<button class="main-btn" onclick="toggle(2)">Get Premium</button>
+
+<div class="social" id="social2">
+
+<a href="https://wa.me/message/L46PEA25DRDKE1" class="whatsapp">WhatsApp</a>
+
+<a href="https://discord.gg/PAsBCMH3vt
+" class="discord">Discord</a>
+
+</div>
+
+</div>
+
+
+<!-- CARD 3 -->
+
+<div class="card">
+
+<h2>Sniper Panel</h2>
+
+<div class="price"> 1 Month $3 / 300TK</div>
+<div class="price"> 1 ob Update $6 / 600TK</div>
+
+<ul>
+<li>✔ Sniper Scope</li>
+<li>✔ Sniper Switch</li>
+<li>✔ Location Menu</li>
+<li>✔ Key Bind System</li
+</ul>
+
+<button class="main-btn" onclick="toggle(3)">Choose Plan</button>
+
+<div class="social" id="social3">
+
+<a href="https://wa.me/message/L46PEA25DRDKE1" class="whatsapp">WhatsApp</a>
+
+<a href="https://discord.gg/PAsBCMH3vt
+" class="discord">Discord</a>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<script>
+
+/* PARTICLES */
+
+particlesJS("particles-js",{
+particles:{
+number:{value:80},
+size:{value:3},
+move:{speed:2},
+line_linked:{
+enable:true,
+distance:150,
+color:"#00f7ff",
+opacity:0.4
+},
+color:{value:"#00f7ff"}
+}
+})
+
+/* BUTTON TOGGLE */
+
+function toggle(num){
+
+let box=document.getElementById("social"+num)
+
+if(box.style.display==="block"){
+
+box.style.display="none"
+
+}else{
+
+box.style.display="block"
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
